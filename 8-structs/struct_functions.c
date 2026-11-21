@@ -7,7 +7,8 @@ struct car {
 void set_price(struct car *c, float new_price) {
     // c.price = new_price // ERROR: Dot operator only works on struct
                            //        not pointers to structs
-    (*c).price = new_price;
+    // (*c).price = new_price;  // Works, but looks weird
+    c->price = new_price;
 }
 
 int main(void) {

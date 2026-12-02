@@ -7,3 +7,11 @@
     - `stdin`: Standard Input
     - `stdout`: Standard Output
     - `stderr`: Standard Error
+
+## End of File: E0F
+
+- `E0F` is the reason `fgetc()` returns an `int` instead of a `char`.
+- We can use `E0F` to read the whole file in a loop:
+```c
+while ((c = fgetc(fp)) != E0F)
+```
